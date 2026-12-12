@@ -46,6 +46,11 @@ $ npm run build   // this will build the server code to es5 js codes and generat
 - Register Feature for every event
 - Footer with quick links and contact details
 
+## Architecture
+
+<img width="6644" height="5300" alt="image" src="https://github.com/user-attachments/assets/3f842a07-d0a7-4a68-b38d-68336ffb6a57" />
+
+
 ## Website Views
 ### Landing Page
 ![image](https://user-images.githubusercontent.com/66035321/139844812-9b3b432b-e8a5-4a9e-a566-0d9bef194bd8.png)
